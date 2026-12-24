@@ -8,6 +8,8 @@
 
 # Secret MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yyeongjin-secret-mcp-0bb78d5e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yyeongjin-secret-mcp-0bb78d5e)
+
 **An evidence-grounded MCP server for web design analysis, screenshot-to-specification workflows, and frontend reconstruction planning.**
 
 ```bash

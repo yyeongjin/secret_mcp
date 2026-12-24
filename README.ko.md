@@ -8,6 +8,8 @@
 
 # Secret MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yyeongjin-secret-mcp-0bb78d5e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yyeongjin-secret-mcp-0bb78d5e)
+
 GDWEB에서 최근 디자인 레퍼런스를 검색하고, **검색 결과 하나마다 별도의 LLM 요청과 별도의 `DESIGN_INDEX` 파일을 생성하는** 로컬 MCP(Model Context Protocol) 서버입니다. 각 파일 내부에는 확인 가능한 페이지·라우트별 레이아웃, 내비게이션, 픽셀 좌표, 색상, 컴포넌트와 반응형 명세가 들어갑니다.
 
 `Secret MCP`라는 이름은 비밀 기능이나 비공개 데이터를 제공한다는 뜻이 아닙니다. 비공개 저장소에서 디자인 사이트를 기반으로 MCP를 만들 수 있을지 실험하면서 붙인 프로젝트명입니다. 현재 프로젝트의 목적은 공개된 디자인 레퍼런스에서 재구현 가능한 구조적 근거를 추출하고, LLM이 새 프로젝트에 적용할 수 있는 작품별 명세로 만드는 것입니다.
